@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý nhân viên</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container my-5">
+        <h1 class="mb-4 text-center">Quản Lý Nhân Viên</h1>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card shadow-sm">
+                    <div class="card-header bg-primary text-white">
+                        Thêm / Sửa Nhân Viên
+                    </div>
+                    <div class="card-body">
+                        <form id="employeeForm">
+                            <div class="mb-3">
+                                <label for="maNhanVien" class="form-label">Mã nhân viên</label>
+                                <input type="text" class="form-control" id="maNhanVien" name="maNhanVien" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="tenNhanVien" class="form-label">Tên nhân viên</label>
+                                <input type="text" class="form-control" id="tenNhanVien" name="tenNhanVien" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="chucVu" class="form-label">Chức vụ</label>
+                                <select class="form-select" id="chucVu" name="chucVu" required>
+                                    <option value="">-- Chọn chức vụ --</option>
+                                    <option value="1">Nhân viên</option>
+                                    <option value="2">Trưởng phòng</option>
+                                    <option value="3">Giám đốc</option>
+                                </select>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="heSoChucVu" class="form-label">Hệ số chức vụ</label>
+                                <input type="number" class="form-control" id="heSoChucVu" name="heSoChucVu" min="0"
+                                    step="0.1" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="luongCoBan" class="form-label">Lương cơ bản</label>
+                                <input type="number" class="form-control" id="luongCoBan" name="luongCoBan" min="0"
+                                    required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="soGioLamTrongThang" class="form-label">Số giờ làm trong tháng</label>
+                                <input type="number" class="form-control" id="soGioLamTrongThang"
+                                    name="soGioLamTrongThang" min="0" required>
+                            </div>
+
+                            <button type="submit" class="btn btn-success">Thêm nhân viên</button>
+                            <button type="button" class="btn btn-primary ms-2" id="btnCapNhat">Cập nhật</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-8">
+                <div class="card shadow-sm">
+                    <div class="card-header bg-secondary text-white">
+                        Danh Sách Nhân Viên
+                    </div>
+                    <div class="card-body">
+                        <table class="table table-bordered table-hover align-middle" id="employeeTable">
+                            <thead class="table-light">
+                                <tr>
+                                    <th>Mã NV</th>
+                                    <th>Tên NV</th>
+                                    <th>Chức vụ</th>
+                                    <th>Hệ số</th>
+                                    <th>Lương cơ bản</th>
+                                    <th>Số giờ/tháng</th>
+                                    <th>Hành động</th>
+                                </tr>
+                            </thead>
+                            <tbody class="table-body">
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.11.0/axios.min.js"
+        integrity="sha512-h9644v03pHqrIHThkvXhB2PJ8zf5E9IyVnrSfZg8Yj8k4RsO4zldcQc4Bi9iVLUCCsqNY0b4WXVV4UB+wbWENA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script type="module" src="./js/main.js"></script>
+</body>
+
+</html>
